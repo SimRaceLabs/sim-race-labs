@@ -1,0 +1,27 @@
+[
+  {
+    "name": "NVIDIA GeForce RTX 5090",
+    "msrp": 1999,
+    "currency": "\u00a3"
+  },
+  {
+    "name": "AMD Radeon RX 7900 XTX",
+    "msrp": 999,
+    "currency": "\u00a3"
+  },
+  {
+    "name": "Intel Core Ultra 9 285K",
+    "msrp": 589,
+    "currency": "\u00a3"
+  },
+  {
+    "name": "Fanatec ClubSport Shifter SQ V1.5",
+    "msrp": 229.99,
+    "currency": "\u00a3"
+  },
+  {
+    "name": "Upshift R-PRO Rig",
+    "msrp": 299.99,
+    "currency": "\u00a3"
+  }
+]
